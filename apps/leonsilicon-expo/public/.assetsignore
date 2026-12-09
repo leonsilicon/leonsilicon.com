@@ -1,0 +1,2 @@
+# Upload every exported file. Without this file, cf deploy skips paths such as node_modules,
+# and Expo exports package assets under assets/__node_modules/.bun/…/node_modules/.

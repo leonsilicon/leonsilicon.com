@@ -14,5 +14,6 @@ apps/leonsilicon-expo/expo-env.d.ts
 dist-android/
 apps/leonsilicon-expo/public/install-qr.png
 .vercel
+.cloudflare/
 .wrangler/
 *.p12
