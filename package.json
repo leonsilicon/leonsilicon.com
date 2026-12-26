@@ -3,9 +3,9 @@
   "private": true,
   "version": "1.0.1",
   "type": "module",
-  "packageManager": "bun@1.4.4",
+  "packageManager": "bun@1.5.0",
   "engines": {
-    "node": ">=22.13.0"
+    "node": ">=26.8.2"
   },
   "workspaces": [
     "apps/*",

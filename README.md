@@ -15,7 +15,7 @@ The Bun workspace, thin `apps/*-expo/src/app` routes, and reverse-domain package
 
 ## Development
 
-Use Bun 1.4.4 and Node.js 22.13 or newer.
+Use Bun 1.5.0 and Node.js 26.8.2 or newer.
 
 ```sh
 bun install --frozen-lockfile
